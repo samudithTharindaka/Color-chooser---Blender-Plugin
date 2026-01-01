@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.blend1
+.vscode/
+.idea/
+.DS_Store
